@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FoundryMate — Warframe Companion Overlay</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #0a0e14; color: #d1d5db; min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 40px 20px; }
+    .card { max-width: 560px; text-align: center; }
+    .logo { width: 80px; height: 80px; margin: 0 auto 24px; }
+    .logo svg { width: 100%; height: 100%; }
+    h1 { color: #68ddff; font-size: 2rem; font-weight: 700; margin-bottom: 8px; letter-spacing: -0.02em; }
+    .tagline { color: rgba(255,255,255,0.6); font-size: 1.05rem; margin-bottom: 32px; line-height: 1.6; }
+    .features { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 36px; text-align: left; }
+    .feature { background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.06); border-radius: 10px; padding: 14px 16px; }
+    .feature strong { color: rgba(255,255,255,0.9); font-size: 0.88rem; display: block; margin-bottom: 2px; }
+    .feature span { color: rgba(255,255,255,0.45); font-size: 0.78rem; line-height: 1.4; }
+    .cta { display: inline-block; background: rgba(104,221,255,0.12); border: 1px solid rgba(104,221,255,0.35); color: #68ddff; border-radius: 10px; padding: 12px 28px; font-weight: 600; font-size: 0.95rem; text-decoration: none; transition: all 0.2s; margin-bottom: 28px; }
+    .cta:hover { background: rgba(104,221,255,0.22); border-color: rgba(104,221,255,0.5); }
+    .links { display: flex; gap: 20px; justify-content: center; }
+    .links a { color: rgba(104,221,255,0.7); font-size: 0.82rem; text-decoration: none; }
+    .links a:hover { text-decoration: underline; color: #68ddff; }
+    .footer { margin-top: 48px; color: rgba(255,255,255,0.25); font-size: 0.75rem; line-height: 1.6; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="logo">
+      <svg viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <polygon points="128,16 232,76 232,180 128,240 24,180 24,76" stroke="rgba(104,221,255,0.6)" stroke-width="3" fill="rgba(104,221,255,0.04)" />
+        <polygon points="128,56 192,96 192,160 128,200 64,160 64,96" fill="rgba(104,221,255,0.15)" />
+        <text x="128" y="148" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-weight="700" font-size="80">FM</text>
+      </svg>
+    </div>
+    <h1>FoundryMate</h1>
+    <p class="tagline">Your all-in-one Warframe companion overlay. Plan mastery, optimize farming, simulate builds, and track market prices — without leaving the game.</p>
+
+    <div class="features">
+      <div class="feature"><strong>Mastery Planner</strong><span>What to build next for max MR</span></div>
+      <div class="feature"><strong>Farm Optimizer</strong><span>Best missions for your shopping list</span></div>
+      <div class="feature"><strong>Build Simulator</strong><span>Theory-craft with real mod stats</span></div>
+      <div class="feature"><strong>Market Prices</strong><span>Live warframe.market pricing</span></div>
+      <div class="feature"><strong>Live Timers</strong><span>Cycles, Baro, events, Nightwave</span></div>
+      <div class="feature"><strong>Relic Planner</strong><span>Match fissures to your relics</span></div>
+    </div>
+
+    <a href="https://www.overwolf.com/app/foundrymate" class="cta">Get FoundryMate on Overwolf</a>
+
+    <div class="links">
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+      <a href="https://github.com/cameronscarlett/foundrymate-site/issues">Report a Bug</a>
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>FoundryMate is a fan-made tool. Not affiliated with Digital Extremes or Overwolf.</p>
+    <p>Warframe is a registered trademark of Digital Extremes Ltd.</p>
+  </div>
+</body>
+</html>

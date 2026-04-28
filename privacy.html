@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FoundryMate Privacy Policy</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 720px; margin: 0 auto; padding: 32px 20px; background: #0f1318; color: #d1d5db; line-height: 1.7; }
+    h1 { color: #68ddff; font-size: 1.6rem; border-bottom: 1px solid rgba(104,221,255,0.2); padding-bottom: 12px; }
+    h2 { color: #93c5fd; font-size: 1.15rem; margin-top: 2rem; }
+    a { color: #68ddff; }
+    table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 0.9rem; }
+    th, td { text-align: left; padding: 8px 12px; border: 1px solid rgba(255,255,255,0.1); }
+    th { background: rgba(104,221,255,0.08); color: #93c5fd; }
+    p { margin: 0.8em 0; }
+    em { color: rgba(255,255,255,0.5); font-style: normal; font-size: 0.85rem; }
+  </style>
+</head>
+<body>
+  <h1>FoundryMate Privacy Policy</h1>
+  <p><em>Last updated: April 26, 2026</em></p>
+
+  <p>FoundryMate is a Warframe companion overlay built on the Overwolf/ow-electron platform. Your privacy matters — this policy explains what data the app accesses, how it's used, and what leaves your computer.</p>
+
+  <h2>Data We Access</h2>
+  <h3>Game Data (via Overwolf Game Events Provider)</h3>
+  <p>FoundryMate reads your Warframe inventory, equipment, blueprints, and crafting state through Overwolf's Game Events Provider (GEP). This includes owned warframes, weapons, companions, archwing, resource quantities, blueprints, foundry crafting progress, and account level/mastery rank.</p>
+  <p><strong>This data is processed entirely on your local machine.</strong> It is never sent to our servers or any third party.</p>
+
+  <h3>Warframe World State</h3>
+  <p>The app fetches publicly available game data from Digital Extremes' API (api.warframe.com) to display fissures, events, Baro Ki'Teer stock, and world cycles. No user data is sent in these requests.</p>
+
+  <h2>Optional Features That Communicate Externally</h2>
+
+  <h3>Warframe Market Integration (Opt-In)</h3>
+  <p>If you choose to use the Warframe Market features, the app communicates with warframe.market to fetch item prices and order data. If you log into Warframe Market through the app, your WFM credentials and trading activity are handled directly between you and warframe.market. FoundryMate does not store your WF Market password.</p>
+
+  <h3>Discord Webhooks (Opt-In)</h3>
+  <p>You may optionally configure a Discord webhook URL to receive alert notifications. Only the specific alert data you configure is sent to the webhook you provide.</p>
+
+  <h3>Squad Sync (Local Network Only)</h3>
+  <p>The Squad Sync feature uses a local WebSocket server (port 47831) for communication between FoundryMate instances on the same network. This data never leaves your local network.</p>
+
+  <h2>Data We Do NOT Collect</h2>
+  <ul>
+    <li>No analytics or telemetry</li>
+    <li>No personal information (name, email, IP address)</li>
+    <li>No usage tracking or behavioral data</li>
+    <li>No crash reporting to external services</li>
+    <li>No advertising identifiers or tracking cookies</li>
+    <li>No data is sold to or shared with third parties</li>
+  </ul>
+
+  <h2>Local Storage</h2>
+  <p>FoundryMate stores your settings, queue, and cached inventory data locally on your computer using Electron's standard storage mechanisms. This data stays on your machine and is not synced to any cloud service.</p>
+
+  <h2>Overwolf Platform</h2>
+  <p>FoundryMate runs on the Overwolf platform, which has its own privacy policy. Overwolf may display ads within the app window (not in-game overlays). Overwolf's data practices are governed by <a href="https://www.overwolf.com/legal/privacy/" target="_blank">Overwolf's Privacy Policy</a>.</p>
+
+  <h2>Third-Party Services</h2>
+  <table>
+    <tr><th>Service</th><th>Purpose</th><th>Data Sent</th></tr>
+    <tr><td>api.warframe.com</td><td>World state (fissures, events)</td><td>None (public API)</td></tr>
+    <tr><td>warframe.market</td><td>Item prices, trading (opt-in)</td><td>WFM auth token (if logged in)</td></tr>
+    <tr><td>wiki.warframe.com / cdn.warframestat.us</td><td>Item images</td><td>None (public CDN)</td></tr>
+    <tr><td>Discord (webhook)</td><td>Alert notifications (opt-in)</td><td>Alert content only</td></tr>
+  </table>
+
+  <h2>Children's Privacy</h2>
+  <p>FoundryMate does not knowingly collect any personal information from anyone, including children under 13.</p>
+
+  <h2>Changes to This Policy</h2>
+  <p>If this policy changes, the updated version will be included with the app and the "Last updated" date will be revised.</p>
+
+  <h2>Contact</h2>
+  <p>For privacy questions or concerns, contact: <a href="mailto:cameronscarlett@gmail.com">cameronscarlett@gmail.com</a></p>
+
+  <p><em>FoundryMate is a fan-made tool and is not affiliated with or endorsed by Digital Extremes, Warframe, or Overwolf.</em></p>
+</body>
+</html>
